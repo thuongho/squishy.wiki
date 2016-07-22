@@ -14,7 +14,8 @@ The push notification service must be initialize with Ionic Platform Web Client.
           "ios": {
             "badge": true,
             "sound": true,
-            "alert": true
+            "alert": true,
+            "clearBadge": true
           },
           "android": {
             "iconColor": "#FB00FE"
