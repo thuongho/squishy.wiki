@@ -5,7 +5,7 @@
 3. **Project name:** PartySquasher
 4. Create
 
-Copy down this info
+Copy down GCM info
 * **Project ID**: partysquasher
 * **Project number**: 39321230002
 
@@ -46,6 +46,14 @@ The SDK tool invoke Keytool to automatically create a debug keystore and key. Th
 2. Go to Ionic.io
 3. PartySquasher app > Settings > Certificates > partysquasher > edit > android
 4. Paste GCM API Key
+
+## Reinstall the cordova push plugin
+1. run `ionic plugin list`
+2. run `ionic plugin rm phonegap-plugin-push`
+3. run `n file
+4. run `ionic plugin add phonegap-plugin-push --variable SENDER_ID="39321230002"`
+5. run `ionic config set dev_push false`
+6. run `ionic build android`
 
 ### Links
 * [Ionic Android Push Profiles](http://docs.ionic.io/docs/android-push-profiles)
