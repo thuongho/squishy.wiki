@@ -22,13 +22,14 @@ Copy down this info
 1. Navigate to Credentials or if clicked on Go to Credentials from above
 2. **Name**: PartySquasherKey
 3. **SHA1**: run `keytool -list -v -keystore ~/.android/debug.keystore` (keystore obtained through step below)
+4. Create Api Key
 
 ### Create Keystore with Android Studio
 * Install Android Studio
 * Load the android folder into Android Studio
 * Tools > android... > SDK Manager > Android SDK  to get the missing compatible SDK.
 * File > Project Structure... > Compile and Build Tool
-* Plug device in and switch device to [USB debugging](https://github.com/bluefoxio/party_squasher_ionic/wiki/Android-Testing)
+* Plug device in and switch device to [USB debugging](https://github.com/thuongho/squishy/wiki/Android-Testing)
 * Run the build so that Keystore is created in ~/.android/debug.keystore
 
 ### Info
@@ -40,7 +41,12 @@ The SDK tool invoke Keytool to automatically create a debug keystore and key. Th
     Key password: "android"
     CN: "CN=Android Debug,O=Android,C=US"
 
-##
+## Hooking up Ionic.io
+1. run `ionic config set gcm_key <your-gcm-project-number>`
+2. Go to Ionic.io
+3. PartySquasher app > Settings > Certificates > partysquasher > edit > android
+4. Paste GCM API Key
 
 ### Links
 * [Ionic Android Push Profiles](http://docs.ionic.io/docs/android-push-profiles)
+* [Sign Your App](https://developer.android.com/studio/publish/app-signing.html#cert) (production)
