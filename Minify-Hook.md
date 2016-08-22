@@ -3,3 +3,5 @@ This app is using the [cordova-uglify](https://github.com/rossmartin/cordova-ugl
 
 * `cordova prepare ios --release` to minify for production ios. 
 * `cordova prepare android --release` to minify for production android.
+
+Running `ionic build ios --release` also works the same.
